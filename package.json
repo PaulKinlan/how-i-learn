@@ -1,0 +1,14 @@
+{
+  "name": "how-i-learn",
+  "private": true,
+  "type": "module",
+  "description": "Chrome extension: re-render any site in the media type you learn best.",
+  "scripts": {
+    "test": "cd extension && deno test tests/",
+    "test:e2e": "node extension/tests/e2e/acceptance.mjs",
+    "build:demo": "node scripts/build-demo.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.62.1"
+  }
+}

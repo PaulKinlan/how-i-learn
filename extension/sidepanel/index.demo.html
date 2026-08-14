@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>How I Learn — demo (aifoc.us as seven media types)</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .demo-note { font-size: .78em; color: #888; padding: 0 14px 14px; }
+    .demo-note a { color: #5ea1ff; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <h1>How I Learn — demo</h1>
+    <div class="topbar-actions">
+      <label for="media-picker">Render as</label>
+      <select id="media-picker">
+        <option value="academic">Academic paper</option>
+        <option value="timeline">Timeline</option>
+        <option value="presentation">Presentation</option>
+        <option value="manga">Manga panels</option>
+        <option value="shortVideo">Short video</option>
+        <option value="tycoon">Tycoon game</option>
+        <option value="audio">Audio summary</option>
+      </select>
+    </div>
+  </header>
+
+  <p class="demo-note">
+    Static demo of the <a href="https://github.com/PaulKinlan/how-i-learn" rel="noopener">How I Learn</a> extension
+    renderers. Content: the homepage + featured essay of <a href="https://aifoc.us/" rel="noopener">aifoc.us</a>,
+    extracted from a dated snapshot (2026-08-14) — no network calls. The extension re-renders
+    <em>any</em> page like this; this demo re-renders one fixed page.
+  </p>
+
+  <main id="output" class="output">
+    <p class="hint">Loading content…</p>
+  </main>
+
+  <script type="module" src="demo.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+fixture server (aifoc snapshot at root): http://127.0.0.1:8899/
+chrome binary: /home/paulkinlan/.cache/ms-playwright/chromium-1223/chrome-linux64/chrome
+chrome launched over CDP: 148.0.7778.96 — extension loaded from /home/paulkinlan/how-i-learn/extension
+extension id: ndnadhokecjgnokkgahnmdegbjcnoblo
+fixture page: AI Focus — Paul Kinlan on how AI is changing the web
+side panel rendered: Academic paper rendering
+
+■ academic paper
+  ✅ academic: paper title present
+  ✅ academic: references listed
+  ✅ academic: scholarly serif typeface (Georgia, "Times New Roman", serif)
+  ✅ academic: two-column body (columns=2)
+
+■ timeline
+  ✅ timeline: 25 chronological events
+  ✅ timeline: disclosure expands (aria-expanded)
+  ✅ timeline: detail region revealed and wired to button
+
+■ presentation
+  ✅ deck: exactly one active slide
+  ✅ deck: next advances counter (Slide 1 / 25 → Slide 3 / 25, 25 slides)
+  ✅ deck: ArrowRight key navigates (Slide 4 / 25)
+  ✅ deck: progress bar filled (16%)
+  ✅ deck: prev button present with disabled state at slide 1..4
+
+■ manga
+  ✅ manga: 9 panels
+  ✅ manga: 15 speech bubbles
+  ✅ manga: reading-direction toggle flips grid (ltr→rtl)
+  ✅ manga: toggle exposes pressed state
+
+■ short video
+  ✅ video: 7 timecoded shots
+  ✅ video: 16:9 preview stage with on-screen text
+  ✅ video: play advances playhead (shot highlighted)
+  ✅ video: progress bar animates (2.14286%)
+  ✅ video: timecode readout advances (0:01)
+  ✅ video: reset returns playhead to 0:00
+
+■ tycoon
+  ✅ tycoon: 9 buildable attractions
+  ✅ tycoon: initial funds $500
+  ✅ tycoon: build deducts cost (500 − 420 = 80)
+  ✅ tycoon: lot marked built
+  ✅ tycoon: income ticks while open (80 → 85)
+  ✅ tycoon: XP awarded (11)
+
+■ audio
+  ✅ audio: transcript has 24 sentences
+  ✅ audio: rate control present
+  ✅ audio: voice selector present
+  ✅ audio: speechSynthesis.speak invoked with page text (“AI Focus…”)
+  ✅ audio: default rate 1× passed to utterance (1×)
+  ✅ audio: stop reports stopped-at, not completion (“Stopped at sentence 1 of 24.” )
+  ✅ audio: natural completion reports narrated-count (“Done — narrated 24 of 24 sentences.” )
+  ✅ audio: rate slider reaches the utterance (rate=1.5×)
+  ✅ audio: full run queued 24 utterances
+  ✅ audio: stopped and completed states are distinguishable
+
+■ restoration (state survives renderer switches)
+  ✅ tycoon: built lot restored after two renderer switches (built=1)
+  ✅ tycoon: funds restored ($85)
+  ✅ deck: moved to a later slide (Slide 5 / 25)
+  ✅ deck: slide position restored across renderer switches (Slide 5 / 25)
+
+■ next-page navigation (same-origin fixture)
+  ✅ navigation: next page re-rendered (AI Focus — slides)
+
+■ extraction error routing (fault injection)
+  ✅ error routing: {error} payload renders visible error, not content (“
+      Couldn’t re-render this page.
+      Fault injected: e…” )
+  ✅ error routing: retry button offered
+  ✅ error routing: retry while fault persists keeps the error state
+  ✅ error routing: retry after fault clears recovers to a render
+
+■ empty / sparse page
+  ✅ empty: limited-content notice shown instead of a broken render
+
+■ failure case (no eligible tab)
+  ✅ failure: hint shown when no http(s) tab exists
+
+■ pages demo (self-contained docs/, served under the /demo/ project prefix)
+  ✅ demo: academic renders (paper-abstract)
+  ✅ demo: timeline renders (tl-event)
+  ✅ demo: presentation renders (is-active)
+  ✅ demo: manga renders (panel)
+  ✅ demo: shortVideo renders (shot)
+  ✅ demo: tycoon renders (lot)
+  ✅ demo: audio renders (sentence)
+  ✅ demo: deck navigation interactive (Slide 1 / 25 → Slide 2 / 25)
+  ✅ demo: tycoon build interactive ($500 → $80)
+  ✅ demo(academic): all 2 rendered image(s) load
+  ✅ demo(manga): all 2 rendered image(s) load
+  ✅ demo: content.json contains no localhost URLs
+  ✅ demo: no localhost refs in the live DOM
+  ✅ demo: all subresources served from the demo origin (8 requests)
+  ✅ demo: no page errors, failed requests, or missing resources (0)
+
+■ console/page errors
+  ✅ fixture page: no uncaught errors (0)
+  ✅ extension page: no uncaught errors (0)
+
+========================================
+RESULT: 66 passed, 0 failed
+Evidence: /home/paulkinlan/how-i-learn/evidence/2026-08-14

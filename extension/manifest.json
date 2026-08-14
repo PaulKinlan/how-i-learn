@@ -3,7 +3,7 @@
   "name": "How I Learn",
   "version": "0.1.0",
   "description": "Re-render any website in the media type you learn best: manga panels, academic paper, timeline, presentation, tycoon game, audio summary, and more.",
-  "permissions": ["sidePanel", "activeTab", "storage"],
+  "permissions": ["sidePanel", "activeTab", "storage", "scripting"],
   "host_permissions": ["<all_urls>"],
   "background": {
     "service_worker": "background/service-worker.js"
