@@ -1,0 +1,47 @@
+:root { color-scheme: light dark; }
+body { margin: 0; font: 15px/1.5 system-ui, sans-serif; }
+.topbar { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid #8882; }
+.topbar h1 { font-size: 16px; margin: 0; }
+.topbar-actions { display: flex; gap: 8px; align-items: center; }
+select, button { font: inherit; padding: 4px 8px; }
+.output { padding: 14px; }
+.hint { color: #888; }
+.nav { padding: 0 14px 20px; border-top: 1px solid #8882; }
+.nav h2 { font-size: 14px; }
+.nav ul { list-style: none; padding: 0; margin: 0; }
+.nav a { color: #36c; }
+
+/* renderer styles */
+.media { max-width: 60em; }
+.academic { font-family: Georgia, serif; }
+.paper-title { font-size: 1.6em; font-weight: 700; }
+.paper-byline { color: #666; font-size: .9em; margin: 4px 0 12px; }
+.paper-abstract { background: #f4f4f4; padding: 10px 12px; border-radius: 6px; margin-bottom: 12px; }
+.paper-refs { margin-top: 18px; font-size: .9em; }
+
+.timeline-track { position: relative; padding-left: 20px; }
+.timeline-node { position: relative; padding: 8px 0 8px 12px; }
+.timeline-node .dot { position: absolute; left: -6px; top: 14px; width: 12px; height: 12px; border-radius: 50%; background: #36c; }
+.tl-label { font-weight: 500; }
+
+.deck .slide { border: 1px solid #8883; border-radius: 10px; padding: 16px; margin: 10px 0; min-height: 90px; }
+.slide-no { color: #999; font-size: .85em; }
+
+.manga-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+.panel { margin: 0; border: 1px solid #8883; border-radius: 8px; overflow: hidden; }
+.panel-art { aspect-ratio: 4/3; background: #eee; display: grid; place-items: center; }
+.panel-art img { width: 100%; height: 100%; object-fit: cover; }
+.placeholder { color: #bbb; font-size: .8em; }
+.panel figcaption { padding: 8px; font-size: .8em; }
+
+.video-script li { margin: 8px 0; }
+.video-script .t { display: inline-block; width: 4em; color: #36c; font-variant-numeric: tabular-nums; }
+
+.game-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.game-tile { border: 1px solid #8883; border-radius: 8px; padding: 12px; display: grid; place-items: center; gap: 6px; text-align: center; }
+.game-icon { font-size: 1.4em; }
+
+.audio button { margin-right: 8px; }
+.audio-transcript { white-space: pre-wrap; font-size: .85em; color: #555; max-height: 40vh; overflow: auto; }
+
+.seam { color: #999; font-size: .8em; font-style: italic; }

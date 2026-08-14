@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "How I Learn",
+  "version": "0.1.0",
+  "description": "Re-render any website in the media type you learn best: manga panels, academic paper, timeline, presentation, tycoon game, audio summary, and more.",
+  "permissions": ["sidePanel", "activeTab", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel/index.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content-script/extract.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "How I Learn"
+  }
+}

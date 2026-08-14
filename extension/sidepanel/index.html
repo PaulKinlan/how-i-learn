@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <title>How I Learn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>How I Learn</h1>
+    <div class="topbar-actions">
+      <label for="media-picker">Render as</label>
+      <select id="media-picker">
+        <option value="academic">Academic paper</option>
+        <option value="timeline">Timeline</option>
+        <option value="presentation">Presentation</option>
+        <option value="manga">Manga panels</option>
+        <option value="shortVideo">Short video</option>
+        <option value="tycoon">Tycoon game</option>
+        <option value="audio">Audio summary</option>
+      </select>
+      <button id="popout" title="Pop out to full screen">⤢</button>
+    </div>
+  </header>
+
+  <div id="output" class="output">
+    <p class="hint">Click the extension icon, or this panel, to re-render the current page.</p>
+  </div>
+
+  <section class="nav">
+    <h2>Next pages</h2>
+    <ul id="nav-links"></ul>
+  </section>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
